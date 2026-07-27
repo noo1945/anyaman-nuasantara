@@ -1,0 +1,92 @@
+
+PETUNJUK PENGGUNAAN DAN INSTALASI WEBSITE ANYAMAN NUSANTARA
+
+
+Project ini dibangun menggunakan HTML, CSS, dan JavaScript 
+
+Berikut adalah langkah-langkah untuk menjalankan dan mempublikasikan website ini:
+
+
+1. PERSYARATAN SISTEM
+
+Tidak ada software khusus yang wajib diinstal untuk melihat website ini secara lokal, cukup browser (Chrome, Firefox, Edge, dll).
+
+Jika ingin menjalankan lewat server lokal (opsional, lihat bagian 3), disarankan sudah ada Python terinstal. Cek dengan mengetik di Command Prompt (CMD) atau Terminal:
+   python --version
+
+Untuk proses upload ke GitHub, Anda memerlukan akun GitHub. Jika belum punya, daftar gratis di:
+   https://github.com/
+
+
+2. CARA MELIHAT WEBSITE (LANGSUNG DARI FOLDER)
+
+1. Ekstrak (unzip) file project ini ke dalam sebuah folder.
+2. Buka folder hasil ekstrak tersebut.
+3. Cari file bernama index.html, lalu klik dua kali untuk membukanya.
+4. Website akan langsung tampil di browser Anda tanpa perlu instalasi apa pun.
+5. Coba buka juga halaman lain lewat menu navigasi di atas: Beranda, Profil, Katalog, dan Kontak.
+
+
+3. CARA MENJALANKAN LEWAT SERVER LOKAL (OPSIONAL)
+
+Cara ini opsional, hanya diperlukan jika ingin pengalaman yang lebih mirip website online.
+
+1. Buka folder project ini di File Explorer.
+2. Klik address bar di atas, ketik "cmd" lalu tekan Enter (Windows), untuk membuka Terminal/CMD yang mengarah langsung ke folder project ini.
+3. Ketikkan perintah berikut:
+
+   python -m http.server 8000
+
+4. Tunggu hingga muncul informasi bahwa server telah berjalan (biasanya di port 8000).
+5. Buka browser web Anda, lalu akses alamat berikut di address bar:
+
+   http://localhost:8000
+
+6. Website Katalog Produk Anyaman Nusantara akan tampil di browser Anda.
+7. Untuk menghentikan server, tekan Ctrl + C di terminal.
+
+
+4. CARA MENGUNGGAH (UPLOAD) KE GITHUB
+
+1. Login ke akun GitHub Anda di https://github.com/
+2. Klik tombol "New" (atau tanda +) untuk membuat repository baru.
+3. Beri nama repository, misalnya: anyaman-nusantara
+4. Pilih "Public", lalu klik "Create repository".
+5. Pada halaman repository yang masih kosong, klik link "uploading an existing file".
+6. Buka folder project ini, pilih semua isinya (index.html, profil.html, katalog.html, kontak.html,
+folder css, folder js, README.md, petunjuk-penggunaan.txt), lalu drag ke halaman GitHub tersebut.
+7. Tunggu proses upload selesai, tulis pesan commit (contoh: "Upload source code awal"), lalu klik "Commit changes".
+
+
+5. CARA MENGAKTIFKAN GITHUB PAGES (PUBLIKASI ONLINE)
+
+1. Pada halaman repository, klik tab "Settings".
+2. Di menu sebelah kiri, klik "Pages".
+3. Pada bagian "Branch", pilih "main" dan folder "/ (root)", lalu klik "Save".
+4. Tunggu 1-2 menit, lalu refresh halaman tersebut.
+5. URL publik akan muncul dengan format:
+
+   https://USERNAME.github.io/anyaman-nusantara/
+
+   (Ganti USERNAME dengan username GitHub Anda)
+
+6. Buka URL tersebut untuk memastikan website sudah tampil online.
+
+
+6. CARA MELAKUKAN PEMBARUAN (UPDATE) SETELAH ONLINE
+
+1. Buka file yang ingin diubah langsung di repository GitHub (contoh: index.html).
+2. Klik ikon pensil (Edit this file) di kanan atas.
+3. Lakukan perubahan yang diinginkan, lalu klik "Commit changes".
+4. Tunggu 1-2 menit, lalu buka kembali URL GitHub Pages Anda dan refresh (Ctrl+Shift+R agar tidak memuat cache lama).
+5. Perubahan yang sudah dibuat akan langsung terlihat di URL publik.
+
+
+7. CATATAN
+
+- Jika halaman menampilkan error 404, periksa kembali penulisan nama file/folder
+(huruf besar-kecil berpengaruh) dan pastikan index.html berada di folder paling luar (root).
+- Data produk website ini diatur di file js/products.js,
+sehingga menambah atau mengubah produk tidak perlu mengedit HTML sama sekali.
+
+Terima kasih!
